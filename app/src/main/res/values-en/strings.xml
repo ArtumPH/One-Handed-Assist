@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">One-Hand Assist</string>
+    <string name="accessibility_service_description">One-Hand Assist feature, helps users operate phone screen with one hand</string>
+    <string name="enable_accessibility">Enable Accessibility Service</string>
+    <string name="enable_overlay">Enable Overlay Permission</string>
+    <string name="service_running">Service is running</string>
+    <string name="service_stopped">Service stopped</string>
+    <string name="start_service">Start Service</string>
+    <string name="stop_service">Stop Service</string>
+    <string name="accessibility_enabled">Accessibility Service Enabled</string>
+    <string name="overlay_granted">Overlay Permission Granted</string>
+    <string name="permissions_ready">Permissions ready, click to start service</string>
+    <string name="usage_tutorial">Usage Tutorial</string>
+    <string name="language_switch">Switch Language</string>
+    <string name="tutorial_title">One-Hand Assist Usage Tutorial</string>
+    <string name="tutorial_step1">1. Enable Accessibility Service</string>
+    <string name="tutorial_step1_desc">Go to Settings > Accessibility > Enable One-Hand Assist Service</string>
+    <string name="tutorial_step2">2. Grant Overlay Permission</string>
+    <string name="tutorial_step2_desc">Allow the app to display over other apps</string>
+    <string name="tutorial_step3">3. Start Service</string>
+    <string name="tutorial_step3_desc">Click the Start Service button, a white circle will appear on the screen</string>
+    <string name="tutorial_step4">4. Move the White Circle</string>
+    <string name="tutorial_step4_desc">Double-tap and hold the white circle, drag it to your preferred position</string>
+    <string name="tutorial_step5">5. Use One-Hand Mode</string>
+    <string name="tutorial_step5_desc">Single-tap and hold the white circle, drag to move the small white dot, release to click at the target position</string>
+    <string name="tutorial_tips">Tip: The small white dot moves at 2x the finger\'s distance, making it easier to reach distant areas</string>
+    <string name="close">Close</string>
+    <string name="accessibility_disclosure_title">Accessibility Service Disclosure</string>
+    <string name="accessibility_disclosure_message">This app requires Accessibility Service to provide the following features:\n\n• Display a floating button on screen to assist one-handed operation\n• Simulate click actions to enable click function\n\nWe commit that:\n• We do NOT collect, store, or transmit any screen content\n• We do NOT access your personal information or sensitive data\n• The service is ONLY used for one-handed control and assistance features\n\nBy clicking \"Agree and Continue\", you acknowledge that you understand and agree to the above disclosure.</string>
+    <string name="accessibility_disclosure_agree">Agree and Continue</string>
+    <string name="accessibility_disclosure_cancel">Exit</string>
+    <string name="permission_settings">Permission Settings</string>
+    <string name="control_center">Control Center</string>
+    <string name="read_screen_content">Read screen content</string>
+    <string name="display_floating_window">Display floating window</string>
+    <string name="running">Running</string>
+    <string name="stopped">Stopped</string>
+    <string name="service_status">Service Status</string>
+    <string name="app_name_english">One Hand Assistant</string>
+    <string name="version">VERSION</string>
+</resources>
+
+

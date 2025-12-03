@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">单手辅助</string>
+    <string name="accessibility_service_description">单手辅助功能，帮助用户单手操作手机屏幕</string>
+    <string name="enable_accessibility">启用无障碍服务</string>
+    <string name="enable_overlay">启用悬浮窗权限</string>
+    <string name="service_running">服务正在运行</string>
+    <string name="service_stopped">服务已停止</string>
+    <string name="start_service">启动服务</string>
+    <string name="stop_service">停止服务</string>
+    <string name="accessibility_enabled">无障碍服务已启用</string>
+    <string name="overlay_granted">悬浮窗权限已授予</string>
+    <string name="permissions_ready">权限已就绪，点击启动服务</string>
+    <string name="usage_tutorial">使用教程</string>
+    <string name="language_switch">语言切换</string>
+    <string name="tutorial_title">单手辅助使用教程</string>
+    <string name="tutorial_step1">1. 启用无障碍服务</string>
+    <string name="tutorial_step1_desc">进入设置 > 无障碍 > 启用单手辅助服务</string>
+    <string name="tutorial_step2">2. 授予悬浮窗权限</string>
+    <string name="tutorial_step2_desc">允许应用在其他应用上层显示</string>
+    <string name="tutorial_step3">3. 启动服务</string>
+    <string name="tutorial_step3_desc">点击启动服务按钮，屏幕上会出现白色圆圈</string>
+    <string name="tutorial_step4">4. 移动白色圆圈</string>
+    <string name="tutorial_step4_desc">双击并按住白色圆圈，拖动到你喜欢的位置</string>
+    <string name="tutorial_step5">5. 使用单手模式</string>
+    <string name="tutorial_step5_desc">单击并按住白色圆圈，拖动来移动小白点，松开手指在目标位置点击</string>
+    <string name="tutorial_tips">小贴士：小白点移动距离是手指移动距离的2倍，更容易触达远处位置</string>
+    <string name="close">关闭</string>
+    <string name="accessibility_disclosure_title">无障碍服务使用说明</string>
+    <string name="accessibility_disclosure_message">本应用需要使用无障碍服务来实现以下功能：\n\n• 在屏幕上显示悬浮按钮，帮助您单手操作手机\n• 模拟点击操作，实现点击功能\n\n我们承诺：\n• 不会收集、存储或传输任何屏幕内容\n• 不会访问您的个人信息或敏感数据\n• 仅用于提供单手操作辅助功能\n\n点击"同意并继续"即表示您理解并同意上述说明。</string>
+    <string name="accessibility_disclosure_agree">同意并继续</string>
+    <string name="accessibility_disclosure_cancel">退出</string>
+    <string name="permission_settings">权限设置</string>
+    <string name="control_center">控制中心</string>
+    <string name="read_screen_content">读取屏幕内容</string>
+    <string name="display_floating_window">显示悬浮窗口</string>
+    <string name="running">运行中</string>
+    <string name="stopped">已停止</string>
+    <string name="service_status">服务状态</string>
+    <string name="app_name_english">One Hand Assistant</string>
+    <string name="version">VERSION</string>
+</resources> 
